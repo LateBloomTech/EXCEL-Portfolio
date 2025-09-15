@@ -19,7 +19,7 @@ Google 広告に加えて **Meta / Yahoo** のサンプルに対応した **マ�
 （詳細についてはDOCSのMulti-Platform-Analysis-Instruction-Manualをご参照ください）
 
 
-**docs:**xlsmを見れない方向けにPIVOTテーブル＋PIVOTグラフのシートPDF、Multi-Platform Analysis.xlsmのKPI可視化シート、ChecklistPDFなど設置しております。
+**docs:** xlsmを見れない方向けにPIVOTテーブル＋PIVOTグラフのシートPDF、Multi-Platform Analysis.xlsmのKPI可視化シート、ChecklistPDFなど設置しております。
 
 **script:** PythonによるPDFファイルフォルダー監視、メール自動送信を行うスクリプトファイル。Gmailで活用できるダミーconfig.jsonを設置しております。
 
